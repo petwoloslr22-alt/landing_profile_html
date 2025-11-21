@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil Pendidikan — Nama Anda</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--primary:#1e90ff;--accent:#ff7f50;--bg:#f5f8ff}
+    body{background:var(--bg);font-family:Inter,system-ui,Arial;color:#222}
+    .hero{padding:3.5rem 0;text-align:center}
+    .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 8px 24px rgba(30,144,255,0.12)}
+    .card-hover{transition:transform .2s ease,box-shadow .2s ease}
+    .card-hover:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(0,0,0,0.08)}
+    .portfolio-img{height:150px;object-fit:cover;border-radius:6px;transition:transform .25s}
+    .portfolio-img:hover{transform:scale(1.04)}
+    .timeline-item{display:flex;gap:.75rem;align-items:flex-start;margin-bottom:1rem}
+    .dot{width:12px;height:12px;border-radius:50%;background:var(--primary);margin-top:6px}
+    .link-underline{position:relative}
+    .link-underline:after{content:'';position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .2s}
+    .link-underline:hover:after{width:100%}
+    @media (max-width:767px){.hero{padding:2rem 0}}
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">Nama Anda</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#education">Pendidikan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#works">Karya</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop" alt="avatar" class="avatar mb-3">
+    <h1 class="h4 mb-1">Nama Anda</h1>
+    <p class="text-muted mb-3">Calon/Alumni S3 — Ilmu Komputer | Fokus: Pendidikan & Data</p>
+    <div class="d-flex justify-content-center gap-2">
+      <a class="btn btn-outline-primary" href="#education">Pendidikan</a>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cvModal">Lihat CV</button>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="py-4">
+  <div class="container">
+    <h5 class="mb-3">Riwayat Pendidikan</h5>
+    <div class="card p-3 card-hover">
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div>
+          <strong>S3 — Universitas ABC</strong>
+          <div class="text-muted small">2022 — Sekarang • Topik: ML untuk Evaluasi Pembelajaran</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot" style="background:var(--accent)"></div>
+        <div>
+          <strong>S2 — Universitas DEF</strong>
+          <div class="text-muted small">2019 — 2021 • Magister Ilmu Komputer</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot" style="background:#6c757d"></div>
+        <div>
+          <strong>S1 — Universitas GHI</strong>
+          <div class="text-muted small">2015 — 2019 • Teknik Informatika</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="py-4 bg-white">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h5 class="mb-0">Karya & Publikasi</h5>
+      <a class="link-underline" href="#">Semua</a>
+    </div>
+
+    <div id="simpleCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-2">
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop" class="w-100 portfolio-img" alt="1"></div>
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1526378722813-3a4b6e6b6b5f?q=80&w=800&auto=format&fit=crop" class="w-100 portfolio-img" alt="2"></div>
+            <div class="d-none d-md-block col-md-4"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800&auto=format&fit=crop" class="w-100 portfolio-img" alt="3"></div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-2">
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=800&auto=format&fit=crop" class="w-100 portfolio-img" alt="4"></div>
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1521334884684-d80222895322?q=80&w=800&auto=format&fit=crop" class="w-100 portfolio-img" alt="5"></div>
+            <div class="d-none d-md-block col-md-4"><img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?q=80&w=800&auto=format&fit=crop" class="w-100 portfolio-img" alt="6"></div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#simpleCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#simpleCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<footer class="py-3 text-center">
+  <div class="container small text-muted">© Nama Anda — Profil Pendidikan</div>
+</footer>
+
+<!-- Modals -->
+<div class="modal fade" id="contactModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Kontak</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body">
+        <form>
+          <input class="form-control mb-2" placeholder="Nama" required>
+          <input class="form-control mb-2" type="email" placeholder="Email" required>
+          <textarea class="form-control mb-2" rows="3" placeholder="Pesan"></textarea>
+        </form>
+      </div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button><button class="btn btn-primary">Kirim</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="cvModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">CV Singkat</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body small text-muted">Ringkasan pendidikan, pengalaman mengajar, dan publikasi. Tambahkan link download jika perlu.</div>
+      <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
